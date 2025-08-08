@@ -1,0 +1,51 @@
+﻿Verfahren_ID,Typ,From,To,From_ISO2,From_ISO3,To_ISO2,To_ISO3
+1,APA,China,USA,CN,CHN,US,USA
+2,APA,Germany,China,DE,DEU,CN,CHN
+3,APA,Germany,Japan,DE,DEU,JP,JPN
+4,APA,China,France,CN,CHN,FR,FRA
+5,APA,Germany,Brazil,DE,DEU,BR,BRA
+6,APA,Germany,South Africa,DE,DEU,ZA,ZAF
+7,APA,Germany,Poland,DE,DEU,PL,POL
+8,APA,Germany,Mexico,DE,DEU,MX,MEX
+9,APA,Poland,United Kingdom,PL,POL,GB,GBR
+10,APA,Germany,Austria,DE,DEU,AT,AUT
+11,APA,Germany,USA,DE,DEU,US,USA
+12,APA,Germany,China,DE,DEU,CN,CHN
+13,APA,Germany,Japan,DE,DEU,JP,JPN
+14,APA,Germany,France,DE,DEU,FR,FRA
+15,APA,United Kingdom,Brazil,GB,GBR,BR,BRA
+16,MAP,Germany,USA,DE,DEU,US,USA
+17,MAP,Germany,China,DE,DEU,CN,CHN
+18,MAP,Germany,Japan,DE,DEU,JP,JPN
+19,MAP,Germany,France,DE,DEU,FR,FRA
+20,MAP,Germany,Brazil,DE,DEU,BR,BRA
+21,MAP,Germany,South Africa,DE,DEU,ZA,ZAF
+22,MAP,Germany,Poland,DE,DEU,PL,POL
+23,MAP,Germany,Mexico,DE,DEU,MX,MEX
+24,MAP,Germany,United Kingdom,DE,DEU,GB,GBR
+25,MAP,Germany,Austria,DE,DEU,AT,AUT
+26,MAP,Germany,USA,DE,DEU,US,USA
+27,MAP,Germany,China,DE,DEU,CN,CHN
+28,MAP,France,Japan,FR,FRA,JP,JPN
+29,MAP,Germany,France,DE,DEU,FR,FRA
+30,MAP,South Africa,Brazil,ZA,ZAF,BR,BRA
+31,MAP,Germany,South Africa,DE,DEU,ZA,ZAF
+32,MAP,Germany,Poland,DE,DEU,PL,POL
+33,MAP,Germany,Mexico,DE,DEU,MX,MEX
+34,MAP,USA,United Kingdom,US,USA,GB,GBR
+35,MAP,Germany,Austria,DE,DEU,AT,AUT
+36,MAP,Germany,USA,DE,DEU,US,USA
+37,MAP,Germany,China,DE,DEU,CN,CHN
+38,MAP,Germany,Japan,DE,DEU,JP,JPN
+39,MAP,Germany,France,DE,DEU,FR,FRA
+40,MAP,Germany,Brazil,DE,DEU,BR,BRA
+41,MAP,Germany,South Africa,DE,DEU,ZA,ZAF
+42,MAP,Germany,Poland,DE,DEU,PL,POL
+43,MAP,Germany,Mexico,DE,DEU,MX,MEX
+44,MAP,Germany,United Kingdom,DE,DEU,GB,GBR
+45,MAP,Germany,Austria,DE,DEU,AT,AUT
+46,MAP,Germany,USA,DE,DEU,US,USA
+47,MAP,Germany,China,DE,DEU,CN,CHN
+48,MAP,Germany,Japan,DE,DEU,JP,JPN
+49,MAP,Germany,France,DE,DEU,FR,FRA
+50,MAP,Germany,Brazil,DE,DEU,BR,BRA
